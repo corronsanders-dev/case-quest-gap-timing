@@ -1,0 +1,7 @@
+stratum,rule,visible,scorable,recall,fpr,loss
+Larger,Change point,0.975,1.0,0.731,0.117,1.367
+Larger,Year-over-year,0.975,1.0,0.241,0.115,3.064
+Larger,Fixed threshold,0.975,1.0,0.238,0.122,3.258
+Smaller,Change point,0.848,0.95,0.631,0.267,1.867
+Smaller,Year-over-year,0.848,0.95,0.335,0.227,2.832
+Smaller,Fixed threshold,0.848,0.95,0.263,0.183,3.167

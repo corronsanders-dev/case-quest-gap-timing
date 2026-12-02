@@ -1,0 +1,4 @@
+,precision,recall,f1,fpr,cond_mae,loss,exact_yield,events_found,false_flags
+Change point,0.78,0.681,0.727,0.192,0.502,1.617,0.412,1962.0,553.0
+Year-over-year,0.628,0.288,0.395,0.171,0.349,2.948,0.211,830.0,492.0
+Fixed threshold,0.622,0.25,0.357,0.152,0.854,3.212,0.099,721.0,438.0

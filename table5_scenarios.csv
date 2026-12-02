@@ -1,0 +1,7 @@
+scenario,series,Change point,Year-over-year,Fixed threshold,Change point loss,Year-over-year loss,Fixed threshold loss
+Stable,960,0.151,0.104,0.022,,,
+Persistently low,960,0.123,0.091,0.295,,,
+One-year dip,960,0.302,0.318,0.14,,,
+Small step,960,0.535,0.202,0.139,2.114,3.292,3.571
+Large step,960,0.859,0.484,0.45,0.803,2.135,2.497
+Gradual decline,960,0.649,0.178,0.163,1.934,3.417,3.57
