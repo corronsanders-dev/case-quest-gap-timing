@@ -89,9 +89,7 @@ tables. AI-assisted drafting affected the abstract, main sections, and
 appendices; it was not limited to spelling or grammar. The statewide numbers are
 from the agency report, and simulation outputs are computed by the accompanying
 script. No private education record was supplied or used. No AI-generated
-classroom intervention was deployed or evaluated for this study. The manuscript
-author is responsible for verifying the evidence and ensuring the final submitted
-wording reflects the author's own analysis and the course's AI policy.
+classroom intervention was deployed or evaluated for this study. 
 
 ## License
 Course project; all rights reserved all rights reserved by
